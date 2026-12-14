@@ -1,0 +1,13 @@
+dataset_version: null      # set when splits are frozen
+group_id: null             # set after feasibility gate
+seeds: [42, 43, 44, 45, 46]
+support_shots: [1, 3, 5]
+lambda_grid: [0, 0.25, 0.5, 1, 2]   # tune on development split only
+traits_per_species: [3, 6]
+experiments:
+  E0: species-name prompts
+  E1: names + generic descriptions
+  E2: names + sourced diagnostic descriptions
+  E3: names + diagnostic descriptions assigned to the wrong candidate
+  E4: diagnostic descriptions without names
+  E5: frozen image prototypes (1/3/5 support observations)

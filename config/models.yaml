@@ -1,0 +1,24 @@
+# Fill in revisions (commit SHAs) when first downloaded. Never use "main" for final runs.
+models:
+  bioclip2:
+    hub_id: imageomics/bioclip-2
+    revision: null
+    role: main frozen image and text encoder
+  biocap:
+    hub_id: imageomics/biocap
+    revision: null
+    role: replication if time permits; follow official preprocessing/projection
+  bioclip25_huge:
+    hub_id: imageomics/bioclip-2.5-vith14
+    revision: null
+    role: post-pilot comparison
+  general_clip:
+    hub_id: null   # choose control after pilot
+    revision: null
+    role: post-pilot control
+environment:
+  python: null
+  torch: null
+  open_clip: null
+  device: null
+  batch_size: 8   # start small; record measured memory and throughput

@@ -1,0 +1,12 @@
+# Pin exact versions after first working install: pip freeze > requirements.lock.txt
+torch
+open_clip_torch      # BioCLIP 2 loads through open_clip (hf-hub:imageomics/bioclip-2)
+huggingface_hub
+pandas
+numpy
+pillow
+imagehash            # perceptual hashes for near-duplicate detection
+requests
+pyyaml
+scikit-learn         # balanced accuracy, confusion matrices
+tqdm

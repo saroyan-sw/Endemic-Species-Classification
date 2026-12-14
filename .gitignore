@@ -1,0 +1,20 @@
+# Large or regenerable data: track manifests, not bytes
+data/raw/*/*
+data/media/**
+data/interim/**
+embeddings/**
+!**/.gitkeep
+!data/raw/*/.gitkeep
+# Keep the small download logs that record revisions and hashes
+!data/raw/*/download_log.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# Model caches and secrets
+.cache/
+hf_cache/
+.env
