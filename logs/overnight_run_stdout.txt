@@ -1,0 +1,35 @@
+2026-12-16T02:09:12 == crypticbio
+2026-12-16T02:09:21 CrypticBio-Common.csv ... 4,021,293 bytes
+CrypticBio-Endagered.csv ... 794,562 bytes
+CrypticBio-CommonUnseen.csv ... 3,467,042 bytes
+CrypticBio-Invasive.csv ... 1,788,762 bytes
+Revision 79c741a758a01047062b2e1a961ef226aa978796; log at C:\Users\saroy\Codes\Endemic_Species\data\raw\crypticbio\download_log.json
+2026-12-16T02:09:21 == speciesplus
+2026-12-16T02:09:30   5 records saved to data\raw\cites\speciesplus_2026-12-16; missing: none
+2026-12-16T02:09:30 == inat_metadata
+2026-12-16T02:09:31 == gbif
+2026-12-16T02:09:34   GBIF Graptemys pearlensis: {'records': 311, 'with_images': 128}
+2026-12-16T02:09:37   GBIF Graptemys gibbonsi: {'records': 290, 'with_images': 99}
+2026-12-16T02:09:39   GBIF Graptemys ernsti: {'records': 308, 'with_images': 83}
+2026-12-16T02:09:44   GBIF Graptemys pulchra: {'records': 711, 'with_images': 305}
+2026-12-16T02:09:48   GBIF Graptemys barbouri: {'records': 627, 'with_images': 130}
+2026-12-16T02:09:48 == inat_photos
+2026-12-16T03:00:12   iNat photos: {'ok': 1025, 'skipped_license': 389, 'failed': 0, 'already': 0}
+2026-12-16T03:00:12 == models
+2026-12-16T03:00:13   imageomics/bioclip-2@2957b322 open_clip_config.json
+2026-12-16T03:00:14   imageomics/bioclip-2@2957b322 open_clip_model.safetensors
+2026-12-16T03:02:26   imageomics/bioclip-2@2957b322 tokenizer.json
+2026-12-16T03:02:27   imageomics/bioclip-2@2957b322 tokenizer_config.json
+2026-12-16T03:02:28   imageomics/bioclip-2@2957b322 special_tokens_map.json
+2026-12-16T03:02:29   imageomics/bioclip-2@2957b322 vocab.json
+2026-12-16T03:02:30   imageomics/bioclip-2@2957b322 merges.txt
+2026-12-16T03:02:30   imageomics/bioclip-2@2957b322 README.md
+2026-12-16T03:02:32   imageomics/biocap@4e544d1d open_clip_config.json
+2026-12-16T03:02:33   imageomics/biocap@4e544d1d open_clip_model.safetensors
+2026-12-16T03:03:33   imageomics/biocap@4e544d1d tokenizer.json
+2026-12-16T03:03:34   imageomics/biocap@4e544d1d tokenizer_config.json
+2026-12-16T03:03:35   imageomics/biocap@4e544d1d special_tokens_map.json
+2026-12-16T03:03:35   imageomics/biocap@4e544d1d vocab.json
+2026-12-16T03:03:36   imageomics/biocap@4e544d1d merges.txt
+2026-12-16T03:03:37   imageomics/biocap@4e544d1d README.md
+2026-12-16T03:03:38 == done: {'crypticbio': 'ok (9s)', 'speciesplus': 'ok (9s)', 'inat_metadata': 'ok (1s)', 'gbif': 'ok (17s)', 'inat_photos': 'ok (3024s)', 'models': 'ok (206s)'}

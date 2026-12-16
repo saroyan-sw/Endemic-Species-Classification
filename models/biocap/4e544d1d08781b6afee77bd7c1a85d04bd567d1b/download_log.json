@@ -1,0 +1,15 @@
+{
+ "repo": "imageomics/biocap",
+ "revision": "4e544d1d08781b6afee77bd7c1a85d04bd567d1b",
+ "files": {
+  "open_clip_config.json": "9b9e36594484422dd8921411178c1dc37c990a08fcea4a4eae969c4cf0b72341",
+  "open_clip_model.safetensors": "c3f1f605e7e7fa7dea72ea4bf1b487af8297edd59e2b802cb28e939ca0103d48",
+  "tokenizer.json": "d8b124290bc4bcd18cd3f72747f525e2a1d8c266cf3089e52da38ee417564ac5",
+  "tokenizer_config.json": "00439066fcba73de57644cf41e4e3b9f2dbb09d7f3fc2005898ba52399045882",
+  "special_tokens_map.json": "c4864a9376a8401918425bed71fc14fc0e81f9b59ec45c1cf96cccb2df508eac",
+  "vocab.json": "5047b556ce86ccaf6aa22b3ffccfc52d391ea4accdab9c2f2407da5b742d4363",
+  "merges.txt": "f526393189112391ce6f9795d4695f704121ce452c3aad1f5335cc41337eba85",
+  "README.md": "d8ffb5dd06c6da95574c1e9202ea26f72c0992cd74da6da780f402001522d50b"
+ },
+ "date": "2026-12-16"
+}

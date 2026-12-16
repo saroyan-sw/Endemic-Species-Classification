@@ -1,0 +1,66 @@
+[
+  {
+    "file": "CrypticBio-Common.csv",
+    "revision": "79c741a758a01047062b2e1a961ef226aa978796",
+    "url": "https://huggingface.co/datasets/gmanolache/CrypticBio/resolve/79c741a758a01047062b2e1a961ef226aa978796/CrypticBio-Benchmark/CrypticBio-Common.csv",
+    "bytes": 4021293,
+    "sha256": "1d841ec6f488823c0ac680347dfd57cc72e042c512e17de71be3d0bab39e796f",
+    "downloaded_utc": "2026-12-15T22:00:22+00:00"
+  },
+  {
+    "file": "CrypticBio-Endagered.csv",
+    "revision": "79c741a758a01047062b2e1a961ef226aa978796",
+    "url": "https://huggingface.co/datasets/gmanolache/CrypticBio/resolve/79c741a758a01047062b2e1a961ef226aa978796/CrypticBio-Benchmark/CrypticBio-Endagered.csv",
+    "bytes": 794562,
+    "sha256": "52bdaf72738ebfcb03e12ae5e5ea7f736fb6262df44f6118565c26c1e473d3fb",
+    "downloaded_utc": "2026-12-15T22:00:23+00:00"
+  },
+  {
+    "file": "CrypticBio-CommonUnseen.csv",
+    "revision": "79c741a758a01047062b2e1a961ef226aa978796",
+    "url": "https://huggingface.co/datasets/gmanolache/CrypticBio/resolve/79c741a758a01047062b2e1a961ef226aa978796/CrypticBio-Benchmark/CrypticBio-CommonUnseen.csv",
+    "bytes": 3467042,
+    "sha256": "36e9490f1e3d338f3681c4f450b1686a65bef2c6c217a9755297f258a8c520af",
+    "downloaded_utc": "2026-12-15T22:00:24+00:00"
+  },
+  {
+    "file": "CrypticBio-Invasive.csv",
+    "revision": "79c741a758a01047062b2e1a961ef226aa978796",
+    "url": "https://huggingface.co/datasets/gmanolache/CrypticBio/resolve/79c741a758a01047062b2e1a961ef226aa978796/CrypticBio-Benchmark/CrypticBio-Invasive.csv",
+    "bytes": 1788762,
+    "sha256": "bca2fe403ac81643ea652479cf190457c19b10b3a922ec23781b65bb5505ac7b",
+    "downloaded_utc": "2026-12-15T22:00:26+00:00"
+  },
+  {
+    "file": "CrypticBio-Common.csv",
+    "revision": "79c741a758a01047062b2e1a961ef226aa978796",
+    "url": "https://huggingface.co/datasets/gmanolache/CrypticBio/resolve/79c741a758a01047062b2e1a961ef226aa978796/CrypticBio-Benchmark/CrypticBio-Common.csv",
+    "bytes": 4021293,
+    "sha256": "1d841ec6f488823c0ac680347dfd57cc72e042c512e17de71be3d0bab39e796f",
+    "downloaded_utc": "2026-12-15T22:09:15+00:00"
+  },
+  {
+    "file": "CrypticBio-Endagered.csv",
+    "revision": "79c741a758a01047062b2e1a961ef226aa978796",
+    "url": "https://huggingface.co/datasets/gmanolache/CrypticBio/resolve/79c741a758a01047062b2e1a961ef226aa978796/CrypticBio-Benchmark/CrypticBio-Endagered.csv",
+    "bytes": 794562,
+    "sha256": "52bdaf72738ebfcb03e12ae5e5ea7f736fb6262df44f6118565c26c1e473d3fb",
+    "downloaded_utc": "2026-12-15T22:09:16+00:00"
+  },
+  {
+    "file": "CrypticBio-CommonUnseen.csv",
+    "revision": "79c741a758a01047062b2e1a961ef226aa978796",
+    "url": "https://huggingface.co/datasets/gmanolache/CrypticBio/resolve/79c741a758a01047062b2e1a961ef226aa978796/CrypticBio-Benchmark/CrypticBio-CommonUnseen.csv",
+    "bytes": 3467042,
+    "sha256": "36e9490f1e3d338f3681c4f450b1686a65bef2c6c217a9755297f258a8c520af",
+    "downloaded_utc": "2026-12-15T22:09:17+00:00"
+  },
+  {
+    "file": "CrypticBio-Invasive.csv",
+    "revision": "79c741a758a01047062b2e1a961ef226aa978796",
+    "url": "https://huggingface.co/datasets/gmanolache/CrypticBio/resolve/79c741a758a01047062b2e1a961ef226aa978796/CrypticBio-Benchmark/CrypticBio-Invasive.csv",
+    "bytes": 1788762,
+    "sha256": "bca2fe403ac81643ea652479cf190457c19b10b3a922ec23781b65bb5505ac7b",
+    "downloaded_utc": "2026-12-15T22:09:21+00:00"
+  }
+]

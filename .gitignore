@@ -18,3 +18,7 @@ __pycache__/
 .cache/
 hf_cache/
 .env
+
+# Model weights (revision + hashes kept in download_log.json)
+models/*/*/*
+!models/*/*/download_log.json
