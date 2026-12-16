@@ -45,3 +45,15 @@ python scripts/01_download_crypticbio_metadata.py
 - Group images by observation/individual into `specimen_cluster_id` before splitting.
 - Define exclusion rules before viewing predictions; log them in `docs/decisions.md`.
 - Freeze splits and trait cards before final evaluation; every later change is a new dataset version.
+
+## Notebooks
+
+`notebooks/01_data_exploration.ipynb` explores the first data pull: counts, observers, geography, licenses,
+sample photos with labels, duplicates, GBIF overlap, CITES listing and CrypticBio coverage.
+
+Notebook outputs (including third-party photos) are stripped on commit by a git filter. Enable it once per clone:
+
+```bash
+git config filter.nbstrip.clean "python -m jupyter nbconvert --clear-output --to notebook --stdin --stdout --log-level=ERROR"
+git config filter.nbstrip.smudge cat
+```
